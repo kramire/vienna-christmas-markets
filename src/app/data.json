@@ -958,7 +958,7 @@
     "coordinates": { "lat": 48.21163, "lng": 16.381463 },
     "transportation": ["U1", "U4", "1", "2"],
     "start": "11/01/2026",
-    "end": "11/30/2026",
+    "end": "02/28/2027",
     "times": [
       ["16:00", "22:00"],
       ["16:00", "22:00"],
@@ -1491,22 +1491,23 @@
     "imgUrl": "",
     "type": "EVENT",
     "offerings": ["OFFERING_GASTRONOMY", "OFFERING_CURLING", "OFFERING_SHOPPING"],
-    "description": "A lovely local market in front of the tram museum! There are decorated trams on display, with some offering indoor seating and drinks. There's crafts for children, live music, and a complimentary postcard stand where you can send seasonal postcards throughout Austria free of charge!",
-    "isThisYearsPricing": false,
+    "description": "A lovely local market in front of the tram museum! There are decorated trams on display, with some offering indoor seating and drinks. There's also live music, a flea market, and a few shopping stands.",
+    "isThisYearsPricing": true,
     "prices": [
       {
         "type": "MULLED_WINE",
-        "value": 5,
+        "value": 5.5,
         "currency": "EUR"
       },
       {
         "type": "PUNCH",
         "value": 5,
-        "currency": "EUR"
+        "currency": "EUR",
+        "hasRange": true
       },
       {
         "type": "NON_ALCOHOLIC",
-        "value": 4,
+        "value": 4.5,
         "currency": "EUR"
       },
       {
@@ -2289,7 +2290,7 @@
     "id": 82,
     "slug": "ruckis-punschstand",
     "name": "Rucki's Punschstand",
-    "isActive": true,
+    "isActive": false,
     "district": "1190",
     "address": "Sonnbergplatz",
     "coordinates": { "lat": 48.242455, "lng": 16.34178 },
@@ -2489,5 +2490,46 @@
     "coordinates": { "lat": 48.224519, "lng": 16.335431 },
     "type": "STREET_LIGHTS",
     "locationType": "STREET"
+  },
+  {
+    "id": 89,
+    "slug": "weihburg-1010",
+    "name": "Weihburg 1010",
+    "isActive": true,
+    "district": "1010",
+    "address": "Weihburggasse 21",
+    "coordinates": { "lat": 48.2059176, "lng": 16.3747714 },
+    "transportation": ["U1", "U3", "2"],
+    "start": "11/12/2026",
+    "end": "12/23/2026",
+    "times": [null, null, ["15:00", "22:00"], ["15:00", "22:00"], ["15:00", "22:00"], ["15:00", "22:00"], null],
+    "website": null,
+    "imgUrl": "",
+    "type": "EVENT",
+    "offerings": ["OFFERING_GASTRONOMY"],
+    "description": "This secret popup punch stand is located in a small courtyard, and includes their own version of the big red bow.",
+    "isThisYearsPricing": true,
+    "prices": [
+      {
+        "type": "MULLED_WINE",
+        "value": 6.9,
+        "currency": "EUR"
+      },
+      {
+        "type": "PUNCH",
+        "value": 6.9,
+        "currency": "EUR"
+      },
+      {
+        "type": "NON_ALCOHOLIC",
+        "value": 6.5,
+        "currency": "EUR"
+      },
+      {
+        "type": "MUG_DEPOSIT",
+        "value": 3,
+        "currency": "EUR"
+      }
+    ]
   }
 ]

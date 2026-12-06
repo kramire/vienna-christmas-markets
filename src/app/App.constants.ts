@@ -57,6 +57,7 @@ import IMG_SRC_79 from '../../public/punsch-karitativ.webp'
 import IMG_SRC_80 from '../../public/bauernmarkt.webp'
 import IMG_SRC_81 from '../../public/obkirchergasse.webp'
 import IMG_SRC_83 from '../../public/schwarzengbergplatz_2026.webp'
+import IMG_SRC_89 from '../../public/weihburg-1010.webp'
 
 import EISSTOCK from '../../public/eisstock.png'
 import ICE_SKATE from '../../public/ice-skate.png'
@@ -133,6 +134,7 @@ export const resultToImgUrlMapping: { [key in number]: StaticImageData } = {
   80: IMG_SRC_80,
   81: IMG_SRC_81,
   83: IMG_SRC_83,
+  89: IMG_SRC_89,
 }
 
 export const sortSelectOptions = {

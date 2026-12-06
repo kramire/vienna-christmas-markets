@@ -32,7 +32,7 @@ function LightsResultCard({ result, resultIdx, isFavorite, toggleFavorite }: Pro
         <CardImage imgSrc={imgSrc} altText={name} imageLoading={resultIdx <= 2 ? 'eager' : 'lazy'} />
       </div>
       <div className="flex w-full flex-1 flex-col justify-between space-y-4 p-4">
-        <div className="flex items-baseline-last gap-2">
+        <div className="flex items-baseline-last gap-2 flex-wrap">
           <h2 className="text-xl font-semibold text-green-950">{name}</h2>
           <p className="text-sm">{`(${locationType === 'STREET' ? t('street') : t('square')})`}</p>
         </div>
