@@ -256,23 +256,27 @@
     "type": "MARKET",
     "offerings": ["OFFERING_GASTRONOMY", "OFFERING_SHOPPING", "OFFERING_CURLING", "OFFERING_KIDS_RIDES"],
     "description": "Tucked away in the courtyard of the university, this low-key market is great for group gatherings. There's a bit of shopping, a few kids rides, and curling, making it perfect for everyone.",
-    "isThisYearsPricing": false,
+    "isThisYearsPricing": true,
     "prices": [
       {
         "type": "MULLED_WINE",
-        "value": 5.8,
-        "currency": "EUR",
-        "hasRange": true
+        "value": 5.6,
+        "currency": "EUR"
       },
       {
         "type": "PUNCH",
-        "value": 5.8,
+        "value": 5.6,
         "currency": "EUR",
         "hasRange": true
       },
       {
         "type": "NON_ALCOHOLIC",
-        "value": 4.9,
+        "value": 5,
+        "currency": "EUR"
+      },
+      {
+        "type": "MUG_DEPOSIT",
+        "value": 5,
         "currency": "EUR"
       },
       {
@@ -597,22 +601,22 @@
     "type": "MARKET",
     "offerings": ["OFFERING_GASTRONOMY", "OFFERING_SHOPPING"],
     "description": "This massive market offers something for everyone. There are shopping stalls with handcrafted items, stands with food and drink, and farm animals!",
-    "isThisYearsPricing": false,
+    "isThisYearsPricing": true,
     "prices": [
       {
         "type": "MULLED_WINE",
-        "value": 5.5,
+        "value": 5.8,
         "currency": "EUR"
       },
       {
         "type": "PUNCH",
-        "value": 5.5,
+        "value": 5.8,
         "currency": "EUR",
         "hasRange": true
       },
       {
         "type": "NON_ALCOHOLIC",
-        "value": 4.5,
+        "value": 5,
         "currency": "EUR",
         "hasRange": true
       },
@@ -2427,8 +2431,24 @@
     "imgUrl": "",
     "type": "EVENT",
     "offerings": ["OFFERING_GASTRONOMY", "OFFERING_SHOPPING"],
-    "isThisYearsPricing": false,
-    "prices": []
+    "isThisYearsPricing": true,
+    "prices": [{
+        "type": "MULLED_WINE",
+        "value": 4.5,
+        "currency": "EUR"
+      },
+      {
+        "type": "PUNCH",
+        "value": 4.5,
+        "currency": "EUR",
+        "hasRange": true
+      },
+      {
+        "type": "NON_ALCOHOLIC",
+        "value": 4.5,
+        "currency": "EUR"
+      }
+    ]
   },
   {
     "id": 85,
